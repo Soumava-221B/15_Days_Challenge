@@ -3,7 +3,7 @@ import { Job } from "@/types";
 export const jobs: Job[] = [
   {
     id: "sia",
-    company: "SIA Health, Team Shiksha",
+    company: "SIA Health",
     role: "Full-stack developer and architect",
     period: "Nov 2025 – Present",
     summary:
