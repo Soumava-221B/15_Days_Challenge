@@ -5,10 +5,12 @@ import ThemeToggle from "./ThemeToggle";
 
 const SiteNav = () => (
   <>
-    {/* Small screens: a sticky bar with the contents folded away. */}
     <header className="sticky top-0 z-40 border-b border-line bg-paper lg:hidden">
+      <div className="absolute left-5 top-1.5 sm:left-8">
+        <ThemeToggle />
+      </div>
       <details className="group">
-        <summary className="flex min-h-14 items-center justify-between px-5 sm:px-8">
+        <summary className="ml-[5.75rem] flex min-h-14 items-center justify-between pr-5 sm:ml-[6.5rem] sm:pr-8">
           <span className="font-bold">{profile.name}</span>
           <span className="text-sm text-muted">
             <span className="group-open:hidden">Contents</span>
@@ -20,25 +22,20 @@ const SiteNav = () => (
           className="border-t border-line px-5 py-3 sm:px-8"
         >
           <Contents />
-          <div className="mt-2 border-t border-line pt-2">
-            <ThemeToggle />
-          </div>
         </nav>
       </details>
     </header>
 
     {/* Large screens: a contents column that stays in view. */}
     <div className="hidden lg:block">
-      <div className="sticky top-0 flex h-screen flex-col border-r border-line py-12 pl-8 pr-6">
-        <Link href="/" className="font-bold leading-tight">
+      <div className="sticky top-0 flex h-screen flex-col items-start border-r border-line py-8 pl-8 pr-6">
+        <ThemeToggle />
+        <Link href="/" className="mt-6 font-bold leading-tight">
           {profile.name}
         </Link>
-        <nav aria-label="Contents" className="mt-8 text-[0.9375rem]">
+        <nav aria-label="Contents" className="mt-6 text-[0.9375rem]">
           <Contents />
         </nav>
-        <div className="mt-auto">
-          <ThemeToggle />
-        </div>
       </div>
     </div>
   </>

@@ -3,7 +3,7 @@ import { Fact, TextLink } from "@/types";
 export const profile = {
   name: "Soumava Das",
   role: "Full-stack developer",
-  statement: "I build web products end to end, and I’m strongest on the backend.",
+  statement: "Building end-to-end web products, backend-focused",
   description:
     "Full-stack developer in Bengaluru, strongest on the backend with Python, FastAPI and PostgreSQL. Also ships React and native Android apps.",
   url: "https://soumavadas.dev",
